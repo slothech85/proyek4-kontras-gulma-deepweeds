@@ -1,0 +1,901 @@
+Filename,Label,Species,y,path,split
+20170920-114700-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114700-3.jpg,train
+20170707-112659-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170707-112659-0.jpg,train
+20170714-114527-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-114527-2.jpg,train
+20170405-154756-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-154756-0.jpg,train
+20170920-132825-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-132825-2.jpg,train
+20170304-124131-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-124131-0.jpg,train
+20170714-114758-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-114758-3.jpg,train
+20161207-112029-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-112029-0.jpg,train
+20170217-121400-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-121400-0.jpg,train
+20170207-154209-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170207-154209-0.jpg,train
+20170714-111501-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-111501-2.jpg,train
+20170501-142822-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-142822-0.jpg,train
+20170920-114105-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114105-3.jpg,train
+20161207-111342-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-111342-0.jpg,train
+20170920-185119-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-185119-1.jpg,train
+20170920-163857-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-163857-3.jpg,train
+20161207-112006-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-112006-0.jpg,train
+20170217-113546-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-113546-0.jpg,train
+20170210-134117-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-134117-0.jpg,train
+20170127-101927-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101927-0.jpg,train
+20170714-143440-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-143440-3.jpg,train
+20170714-143745-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-143745-2.jpg,train
+20170217-112836-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-112836-0.jpg,train
+20170714-132633-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-132633-1.jpg,train
+20170130-102504-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102504-0.jpg,train
+20170718-101327-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-101327-2.jpg,train
+20171102-122707-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122707-1.jpg,train
+20170405-155115-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-155115-0.jpg,train
+20170920-101720-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-101720-1.jpg,train
+20170811-104926-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-104926-2.jpg,train
+20171102-120702-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120702-2.jpg,train
+20170920-101006-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-101006-2.jpg,train
+20170920-114029-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114029-3.jpg,train
+20171102-120429-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120429-2.jpg,train
+20170714-111100-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-111100-1.jpg,train
+20170920-111732-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-111732-2.jpg,train
+20170920-163134-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-163134-3.jpg,train
+20170811-132707-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-132707-1.jpg,train
+20171102-115333-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115333-3.jpg,train
+20170920-185231-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-185231-1.jpg,train
+20170714-115933-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115933-3.jpg,train
+20170811-104642-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-104642-2.jpg,train
+20170920-130542-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-130542-2.jpg,train
+20170920-114423-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114423-2.jpg,train
+20170127-101639-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101639-0.jpg,train
+20170715-144604-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-144604-1.jpg,train
+20170217-115626-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-115626-0.jpg,train
+20170920-185441-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-185441-1.jpg,train
+20171102-120552-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120552-1.jpg,train
+20170715-174216-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-174216-1.jpg,train
+20170127-100724-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-100724-0.jpg,train
+20170714-135441-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-135441-2.jpg,train
+20171102-102346-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-102346-3.jpg,train
+20170920-095212-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095212-2.jpg,train
+20170501-144018-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144018-0.jpg,train
+20171102-120816-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120816-1.jpg,train
+20170304-125237-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-125237-0.jpg,train
+20170920-113450-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113450-2.jpg,train
+20170714-115700-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115700-3.jpg,train
+20170920-101832-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-101832-2.jpg,train
+20170714-134102-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-134102-1.jpg,train
+20170920-112746-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-112746-3.jpg,train
+20160928-140731-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20160928-140731-0.jpg,train
+20170920-180247-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-180247-1.jpg,train
+20170501-143240-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-143240-0.jpg,train
+20170920-184039-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-184039-1.jpg,train
+20170920-191506-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-191506-1.jpg,train
+20170811-131127-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-131127-2.jpg,train
+20171102-120624-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120624-1.jpg,train
+20170207-154732-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170207-154732-0.jpg,train
+20170126-095258-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-095258-0.jpg,train
+20171102-120507-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120507-1.jpg,train
+20170920-183415-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-183415-1.jpg,train
+20171102-123451-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-123451-3.jpg,train
+20170127-102032-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-102032-0.jpg,train
+20170405-155840-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-155840-0.jpg,train
+20170501-143522-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-143522-0.jpg,train
+20171102-122336-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122336-1.jpg,train
+20170718-100100-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-100100-2.jpg,train
+20170711-114223-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170711-114223-0.jpg,train
+20170920-110443-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-110443-2.jpg,train
+20170718-133537-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-133537-2.jpg,train
+20170501-144221-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144221-0.jpg,train
+20170217-122313-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-122313-0.jpg,train
+20170811-133606-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-133606-2.jpg,train
+20170714-121717-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-121717-2.jpg,train
+20171102-104334-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-104334-1.jpg,train
+20170210-133033-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-133033-0.jpg,train
+20170714-143030-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-143030-3.jpg,train
+20170217-152510-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-152510-0.jpg,train
+20171102-120502-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120502-2.jpg,train
+20170920-115351-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115351-2.jpg,train
+20170210-150618-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-150618-0.jpg,train
+20170715-155323-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-155323-1.jpg,train
+20171102-114742-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-114742-1.jpg,train
+20170920-162827-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-162827-3.jpg,train
+20170920-115235-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115235-3.jpg,train
+20171102-120721-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120721-3.jpg,train
+20170405-155438-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-155438-0.jpg,train
+20170811-134314-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-134314-2.jpg,train
+20170405-155206-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-155206-0.jpg,train
+20170714-142743-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142743-3.jpg,train
+20170127-103025-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-103025-0.jpg,train
+20170126-095653-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-095653-0.jpg,train
+20170920-095943-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095943-2.jpg,train
+20170714-115754-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115754-3.jpg,train
+20170715-113722-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-113722-1.jpg,train
+20170715-133445-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-133445-1.jpg,train
+20170920-175309-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-175309-1.jpg,train
+20170811-134147-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-134147-2.jpg,train
+20170410-154213-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-154213-0.jpg,train
+20170714-143530-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-143530-2.jpg,train
+20170501-142418-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-142418-0.jpg,train
+20161207-144902-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-144902-0.jpg,train
+20170127-101528-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101528-0.jpg,train
+20170304-125249-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-125249-0.jpg,train
+20170610-121802-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-121802-0.jpg,train
+20170610-123408-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-123408-0.jpg,train
+20170714-133654-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-133654-1.jpg,train
+20170501-142257-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-142257-0.jpg,train
+20170714-143145-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-143145-2.jpg,train
+20170210-133023-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-133023-0.jpg,train
+20171102-115127-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115127-1.jpg,train
+20170304-124728-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-124728-0.jpg,train
+20170920-133648-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-133648-2.jpg,train
+20170210-131804-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-131804-0.jpg,train
+20170501-143014-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-143014-0.jpg,train
+20170714-114719-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-114719-3.jpg,train
+20171102-103932-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-103932-1.jpg,train
+20171102-120436-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120436-1.jpg,train
+20170920-164305-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-164305-3.jpg,train
+20170610-122844-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122844-0.jpg,train
+20170405-160013-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-160013-0.jpg,train
+20170405-155358-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-155358-0.jpg,train
+20170304-125409-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-125409-0.jpg,train
+20170217-113104-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-113104-0.jpg,train
+20170405-155317-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-155317-0.jpg,train
+20170130-102645-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102645-0.jpg,train
+20170715-114315-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-114315-1.jpg,train
+20170811-113519-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-113519-1.jpg,train
+20170410-124408-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-124408-0.jpg,train
+20170920-113736-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113736-3.jpg,train
+20170811-130615-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-130615-1.jpg,train
+20170711-113055-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170711-113055-0.jpg,train
+20170920-163354-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-163354-3.jpg,train
+20170920-114328-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114328-3.jpg,train
+20170714-115558-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115558-3.jpg,train
+20170920-171109-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-171109-3.jpg,train
+20170811-103652-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-103652-1.jpg,train
+20170714-142944-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142944-3.jpg,train
+20170210-132528-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-132528-0.jpg,train
+20170210-132252-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-132252-0.jpg,train
+20170811-133725-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-133725-1.jpg,train
+20170920-171751-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-171751-1.jpg,train
+20170610-122519-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122519-0.jpg,train
+20170217-120349-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-120349-0.jpg,train
+20170920-172208-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-172208-1.jpg,train
+20170920-100116-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100116-2.jpg,train
+20170718-094600-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-094600-2.jpg,train
+20170714-111510-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-111510-1.jpg,train
+20170705-165342-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170705-165342-0.jpg,train
+20170811-130153-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-130153-1.jpg,train
+20170920-101745-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-101745-1.jpg,train
+20170920-120351-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-120351-2.jpg,train
+20170714-120322-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120322-2.jpg,train
+20170920-115735-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115735-2.jpg,train
+20170210-132204-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-132204-0.jpg,train
+20170521-153419-0.jpg,1,Lantana,1,/content/deepweeds/images/20170521-153419-0.jpg,train
+20171102-115909-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115909-1.jpg,train
+20170920-100212-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100212-1.jpg,train
+20170714-115433-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115433-2.jpg,train
+20170217-120141-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-120141-0.jpg,train
+20170706-110654-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170706-110654-0.jpg,train
+20170705-162924-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170705-162924-0.jpg,train
+20170718-132145-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-132145-2.jpg,train
+20171102-121420-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121420-2.jpg,train
+20171102-121356-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121356-3.jpg,train
+20160928-142103-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20160928-142103-0.jpg,train
+20170811-100650-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-100650-2.jpg,train
+20170920-100748-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100748-2.jpg,train
+20170714-130008-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-130008-1.jpg,train
+20161207-112245-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-112245-0.jpg,train
+20170920-113554-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113554-3.jpg,train
+20170920-162654-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-162654-3.jpg,train
+20170714-121303-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-121303-2.jpg,train
+20171102-123136-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-123136-2.jpg,train
+20170711-114412-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170711-114412-0.jpg,train
+20171102-123049-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-123049-2.jpg,train
+20171102-115622-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115622-3.jpg,train
+20170711-115716-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170711-115716-0.jpg,train
+20170920-100125-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100125-1.jpg,train
+20170811-130423-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-130423-1.jpg,train
+20170715-160631-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-160631-1.jpg,train
+20170920-184115-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-184115-1.jpg,train
+20171102-123107-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-123107-2.jpg,train
+20170920-113437-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113437-3.jpg,train
+20170920-183728-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-183728-1.jpg,train
+20170410-124328-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-124328-0.jpg,train
+20170217-111728-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-111728-0.jpg,train
+20170126-100012-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-100012-0.jpg,train
+20170610-122104-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122104-0.jpg,train
+20170410-154734-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-154734-0.jpg,train
+20170811-103749-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-103749-1.jpg,train
+20170714-121635-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-121635-3.jpg,train
+20170714-121811-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-121811-3.jpg,train
+20170920-131101-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-131101-2.jpg,train
+20170715-140651-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-140651-1.jpg,train
+20170714-133204-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-133204-1.jpg,train
+20170920-113838-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113838-2.jpg,train
+20170714-150357-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-150357-1.jpg,train
+20170714-190038-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-190038-1.jpg,train
+20170705-162907-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170705-162907-0.jpg,train
+20171025-082253-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20171025-082253-1.jpg,train
+20170920-100219-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100219-3.jpg,train
+20170920-134843-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-134843-2.jpg,train
+20170715-112159-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-112159-1.jpg,train
+20171102-122946-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122946-2.jpg,train
+20170714-111135-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-111135-1.jpg,train
+20170920-113703-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113703-3.jpg,train
+20170714-165850-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-165850-1.jpg,train
+20170920-101830-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-101830-3.jpg,train
+20170217-104514-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-104514-0.jpg,train
+20170714-144010-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-144010-2.jpg,train
+20170210-133939-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-133939-0.jpg,train
+20170126-100338-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-100338-0.jpg,train
+20170920-131212-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-131212-2.jpg,train
+20170714-120906-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120906-2.jpg,train
+20171102-115858-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115858-1.jpg,train
+20170501-142722-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-142722-0.jpg,train
+20170920-095354-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095354-1.jpg,train
+20170127-101203-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101203-0.jpg,train
+20170522-093530-0.jpg,1,Lantana,1,/content/deepweeds/images/20170522-093530-0.jpg,train
+20170207-153656-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170207-153656-0.jpg,train
+20170714-190106-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-190106-1.jpg,train
+20170405-155046-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-155046-0.jpg,train
+20170718-100427-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-100427-2.jpg,train
+20170714-113627-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-113627-3.jpg,train
+20171102-105034-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-105034-3.jpg,train
+20170704-153924-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170704-153924-0.jpg,train
+20170217-101732-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-101732-0.jpg,train
+20170210-145719-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-145719-0.jpg,train
+20170405-154606-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-154606-0.jpg,train
+20170714-115243-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115243-2.jpg,train
+20170714-111357-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-111357-2.jpg,train
+20170714-122322-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-122322-2.jpg,train
+20170920-115556-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115556-2.jpg,train
+20170920-183833-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-183833-1.jpg,train
+20170718-101731-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-101731-2.jpg,train
+20161207-111903-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-111903-0.jpg,train
+20170920-180912-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-180912-1.jpg,train
+20170522-093544-0.jpg,1,Lantana,1,/content/deepweeds/images/20170522-093544-0.jpg,train
+20170714-122801-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-122801-3.jpg,train
+20170410-154316-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-154316-0.jpg,train
+20170714-170203-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-170203-1.jpg,train
+20171102-121759-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121759-3.jpg,train
+20170714-143217-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-143217-1.jpg,train
+20170920-100056-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100056-3.jpg,train
+20170711-120700-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170711-120700-0.jpg,train
+20171102-104940-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-104940-2.jpg,train
+20170127-101830-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101830-0.jpg,train
+20170405-154952-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-154952-0.jpg,train
+20161207-110730-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-110730-0.jpg,train
+20170501-143547-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-143547-0.jpg,train
+20170130-102546-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102546-0.jpg,train
+20170304-124503-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-124503-0.jpg,train
+20170217-115828-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-115828-0.jpg,train
+20171102-122425-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122425-1.jpg,train
+20171102-104838-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-104838-3.jpg,train
+20171025-082743-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20171025-082743-1.jpg,train
+20170920-114815-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114815-3.jpg,train
+20170130-102531-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102531-0.jpg,train
+20170811-130340-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-130340-1.jpg,train
+20161207-144824-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-144824-0.jpg,train
+20170920-192527-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-192527-1.jpg,train
+20170127-102348-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-102348-0.jpg,train
+20170920-133501-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-133501-2.jpg,train
+20170714-143942-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-143942-2.jpg,train
+20170714-111117-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-111117-1.jpg,train
+20170501-144239-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144239-0.jpg,train
+20170811-133144-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-133144-1.jpg,train
+20170715-150117-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-150117-1.jpg,train
+20171102-115949-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115949-1.jpg,train
+20170410-154004-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-154004-0.jpg,train
+20170811-122931-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-122931-2.jpg,train
+20171102-115316-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115316-1.jpg,train
+20170920-115617-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115617-2.jpg,train
+20170210-150642-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-150642-0.jpg,train
+20170714-122340-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-122340-2.jpg,train
+20170714-142559-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142559-2.jpg,train
+20170920-115819-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115819-2.jpg,train
+20170718-101226-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-101226-2.jpg,train
+20170714-121934-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-121934-2.jpg,train
+20170804-132430-1.jpg,1,Lantana,1,/content/deepweeds/images/20170804-132430-1.jpg,train
+20170920-140215-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-140215-2.jpg,train
+20170811-110307-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-110307-2.jpg,train
+20170714-150233-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-150233-1.jpg,train
+20170811-133219-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-133219-2.jpg,train
+20170126-100535-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-100535-0.jpg,train
+20170126-100130-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-100130-0.jpg,train
+20170715-100942-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-100942-1.jpg,train
+20170920-164451-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-164451-3.jpg,train
+20170920-101034-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-101034-2.jpg,train
+20170304-130321-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-130321-0.jpg,train
+20161207-145147-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-145147-0.jpg,train
+20170811-110054-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-110054-2.jpg,train
+20170714-120600-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120600-3.jpg,train
+20171102-115646-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115646-3.jpg,train
+20170207-153455-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170207-153455-0.jpg,train
+20170920-163929-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-163929-3.jpg,train
+20170811-105029-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-105029-2.jpg,train
+20170811-110609-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-110609-1.jpg,train
+20170718-094425-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-094425-2.jpg,train
+20170127-101737-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101737-0.jpg,train
+20170210-145705-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-145705-0.jpg,train
+20170217-111344-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-111344-0.jpg,train
+20170627-103534-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170627-103534-0.jpg,train
+20170210-132012-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-132012-0.jpg,train
+20170217-104135-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-104135-0.jpg,train
+20170501-142730-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-142730-0.jpg,train
+20170130-102503-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102503-0.jpg,train
+20170217-122002-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-122002-0.jpg,train
+20170714-150422-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-150422-1.jpg,train
+20170920-094037-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-094037-2.jpg,train
+20170706-130316-3.jpg,1,Lantana,1,/content/deepweeds/images/20170706-130316-3.jpg,train
+20171102-105848-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-105848-2.jpg,train
+20170920-112929-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-112929-3.jpg,train
+20170811-131532-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-131532-2.jpg,train
+20171102-121717-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121717-1.jpg,train
+20170522-123416-0.jpg,1,Lantana,1,/content/deepweeds/images/20170522-123416-0.jpg,train
+20170718-100708-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-100708-2.jpg,train
+20170210-144659-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-144659-0.jpg,train
+20170920-172057-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-172057-1.jpg,train
+20170714-122308-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-122308-3.jpg,train
+20170920-180512-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-180512-1.jpg,train
+20171102-115846-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115846-1.jpg,train
+20171102-103326-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-103326-3.jpg,train
+20170811-104441-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-104441-2.jpg,train
+20170920-182951-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-182951-1.jpg,train
+20170714-142800-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142800-3.jpg,train
+20170715-121327-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-121327-1.jpg,train
+20170707-114844-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170707-114844-0.jpg,train
+20170920-133931-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-133931-2.jpg,train
+20170126-095821-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-095821-0.jpg,train
+20170715-154735-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-154735-1.jpg,train
+20170714-135749-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-135749-2.jpg,train
+20170920-120001-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-120001-2.jpg,train
+20170920-101929-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-101929-1.jpg,train
+20170405-155903-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-155903-0.jpg,train
+20170217-120132-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-120132-0.jpg,train
+20170714-115346-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115346-3.jpg,train
+20170501-144519-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144519-0.jpg,train
+20170811-103813-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-103813-2.jpg,train
+20170410-124154-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-124154-0.jpg,train
+20170714-115644-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115644-3.jpg,train
+20170126-100451-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-100451-0.jpg,train
+20170217-112946-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-112946-0.jpg,train
+20170920-132131-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-132131-2.jpg,train
+20170714-130802-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-130802-1.jpg,train
+20171102-120252-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120252-1.jpg,train
+20171102-103210-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-103210-2.jpg,train
+20170811-104712-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-104712-2.jpg,train
+20170714-135050-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-135050-2.jpg,train
+20170217-120123-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-120123-0.jpg,train
+20170920-100234-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100234-1.jpg,train
+20171102-123402-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-123402-1.jpg,train
+20170811-111527-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-111527-1.jpg,train
+20170920-165451-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-165451-1.jpg,train
+20170126-095106-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-095106-0.jpg,train
+20170811-162648-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-162648-1.jpg,train
+20170210-133114-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-133114-0.jpg,train
+20170627-103354-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170627-103354-0.jpg,train
+20170714-142225-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142225-3.jpg,train
+20170610-123247-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-123247-0.jpg,train
+20170706-130106-3.jpg,1,Lantana,1,/content/deepweeds/images/20170706-130106-3.jpg,train
+20170210-133852-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-133852-0.jpg,train
+20170811-132457-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-132457-1.jpg,train
+20171102-122318-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122318-1.jpg,train
+20170714-110952-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-110952-3.jpg,train
+20170714-170242-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-170242-1.jpg,train
+20170920-184941-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-184941-1.jpg,train
+20170714-150034-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-150034-1.jpg,train
+20171102-122750-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122750-1.jpg,train
+20170127-103224-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-103224-0.jpg,train
+20170714-115301-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115301-2.jpg,train
+20170920-164822-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-164822-3.jpg,train
+20170217-145531-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-145531-0.jpg,train
+20170714-170224-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-170224-1.jpg,train
+20170714-112957-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-112957-2.jpg,train
+20170920-191748-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-191748-1.jpg,train
+20170920-110840-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-110840-3.jpg,train
+20171102-103736-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-103736-2.jpg,train
+20170714-130106-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-130106-1.jpg,train
+20161207-111122-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-111122-0.jpg,train
+20170127-101008-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101008-0.jpg,train
+20170718-100831-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-100831-2.jpg,train
+20170714-120513-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120513-2.jpg,train
+20170217-111334-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-111334-0.jpg,train
+20170920-185332-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-185332-1.jpg,train
+20170217-103427-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-103427-0.jpg,train
+20171102-120414-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120414-2.jpg,train
+20170714-141757-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-141757-3.jpg,train
+20170811-124803-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-124803-2.jpg,train
+20170811-132732-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-132732-1.jpg,train
+20170130-102448-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102448-0.jpg,train
+20170920-114250-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114250-2.jpg,train
+20170207-154622-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170207-154622-0.jpg,train
+20170920-162022-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-162022-3.jpg,train
+20170217-152041-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-152041-0.jpg,train
+20170920-160103-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-160103-3.jpg,train
+20170920-113312-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113312-3.jpg,train
+20170714-112004-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-112004-2.jpg,train
+20170130-102324-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102324-0.jpg,train
+20170410-124301-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-124301-0.jpg,train
+20170811-104503-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-104503-2.jpg,train
+20170715-114729-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-114729-1.jpg,train
+20170920-160641-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-160641-3.jpg,train
+20171102-122445-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122445-3.jpg,train
+20170522-093614-0.jpg,1,Lantana,1,/content/deepweeds/images/20170522-093614-0.jpg,train
+20170714-140006-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-140006-2.jpg,train
+20170920-162920-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-162920-3.jpg,train
+20170920-130842-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-130842-2.jpg,train
+20170405-155159-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-155159-0.jpg,train
+20170130-102228-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102228-0.jpg,train
+20170811-104825-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-104825-2.jpg,train
+20170920-120234-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-120234-2.jpg,train
+20170920-184010-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-184010-1.jpg,train
+20170811-134426-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-134426-1.jpg,train
+20170811-132150-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-132150-2.jpg,train
+20170920-121355-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-121355-2.jpg,train
+20170217-103444-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-103444-0.jpg,train
+20170920-120250-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-120250-2.jpg,train
+20161207-142413-0.jpg,1,Lantana,1,/content/deepweeds/images/20161207-142413-0.jpg,train
+20170920-160657-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-160657-3.jpg,train
+20170217-122030-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-122030-0.jpg,train
+20170501-144442-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144442-0.jpg,train
+20170920-172123-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-172123-1.jpg,train
+20170130-102100-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102100-0.jpg,train
+20170405-160203-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-160203-0.jpg,train
+20170920-114517-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114517-2.jpg,train
+20170920-160634-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-160634-3.jpg,train
+20170920-171408-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-171408-3.jpg,train
+20170127-102310-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-102310-0.jpg,train
+20170811-162102-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-162102-1.jpg,train
+20171102-122109-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122109-2.jpg,train
+20170811-133943-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-133943-2.jpg,train
+20170920-100529-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100529-1.jpg,train
+20170715-133401-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-133401-1.jpg,train
+20170627-103800-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170627-103800-0.jpg,train
+20171102-122142-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122142-3.jpg,train
+20170714-170337-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-170337-1.jpg,train
+20170714-142422-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142422-2.jpg,train
+20170714-112150-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-112150-2.jpg,train
+20170714-135825-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-135825-2.jpg,train
+20170126-095726-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-095726-0.jpg,train
+20171102-115408-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115408-3.jpg,train
+20170811-134909-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-134909-2.jpg,train
+20170210-132833-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-132833-0.jpg,train
+20170715-124544-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-124544-1.jpg,train
+20170126-095837-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-095837-0.jpg,train
+20170714-120827-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120827-3.jpg,train
+20170804-132738-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170804-132738-1.jpg,train
+20170704-151605-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170704-151605-0.jpg,train
+20170803-130731-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170803-130731-1.jpg,train
+20170714-113549-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-113549-2.jpg,train
+20170714-142704-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142704-3.jpg,train
+20170920-114706-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114706-2.jpg,train
+20170811-104301-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-104301-2.jpg,train
+20170920-174058-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-174058-1.jpg,train
+20170126-100221-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-100221-0.jpg,train
+20170920-191627-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-191627-1.jpg,train
+20170210-132214-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-132214-0.jpg,train
+20170714-141813-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-141813-3.jpg,train
+20170920-095231-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095231-1.jpg,train
+20170304-124121-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-124121-0.jpg,train
+20170920-132506-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-132506-2.jpg,train
+20170811-132846-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-132846-2.jpg,train
+20170920-162545-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-162545-3.jpg,train
+20170920-112533-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-112533-2.jpg,train
+20170207-153439-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170207-153439-0.jpg,train
+20170714-110205-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-110205-1.jpg,train
+20170126-100629-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-100629-0.jpg,train
+20170714-142927-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142927-3.jpg,train
+20170610-122952-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122952-0.jpg,train
+20170126-095322-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-095322-0.jpg,train
+20170501-144456-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144456-0.jpg,train
+20171102-102120-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-102120-1.jpg,train
+20170217-115656-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-115656-0.jpg,train
+20170217-115414-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-115414-0.jpg,train
+20170304-124953-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-124953-0.jpg,train
+20170714-113316-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-113316-2.jpg,train
+20170130-102729-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102729-0.jpg,train
+20171102-104707-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-104707-1.jpg,train
+20170811-155029-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-155029-2.jpg,train
+20170811-111153-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-111153-1.jpg,train
+20170410-153913-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-153913-0.jpg,train
+20170501-143630-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-143630-0.jpg,train
+20170714-120304-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120304-3.jpg,train
+20170714-135247-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-135247-2.jpg,train
+20170714-120336-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120336-3.jpg,train
+20170920-094516-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-094516-2.jpg,train
+20171102-123156-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-123156-1.jpg,train
+20170217-111529-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-111529-0.jpg,train
+20171102-103146-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-103146-2.jpg,train
+20170920-101258-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-101258-1.jpg,train
+20170811-130639-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-130639-1.jpg,train
+20171102-123535-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-123535-3.jpg,train
+20170721-115458-1.jpg,1,Lantana,1,/content/deepweeds/images/20170721-115458-1.jpg,train
+20170126-100459-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-100459-0.jpg,train
+20170704-151522-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170704-151522-0.jpg,train
+20170920-115200-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115200-3.jpg,train
+20170920-131038-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-131038-2.jpg,train
+20170217-113329-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-113329-0.jpg,train
+20170920-095040-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095040-3.jpg,train
+20171102-120620-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120620-3.jpg,train
+20170127-101902-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101902-0.jpg,train
+20170714-110717-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-110717-1.jpg,train
+20170906-094212-4.jpg,0,Chinee apple,0,/content/deepweeds/images/20170906-094212-4.jpg,train
+20171102-122854-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122854-1.jpg,train
+20170920-114220-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114220-3.jpg,train
+20170803-132744-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170803-132744-1.jpg,train
+20170714-112727-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-112727-2.jpg,train
+20170920-162737-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-162737-3.jpg,train
+20170610-122556-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122556-0.jpg,train
+20170811-111506-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-111506-1.jpg,train
+20170920-112602-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-112602-3.jpg,train
+20170304-125003-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-125003-0.jpg,train
+20170714-120228-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120228-3.jpg,train
+20170501-143714-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-143714-0.jpg,train
+20170920-162211-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-162211-3.jpg,train
+20170920-131020-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-131020-2.jpg,train
+20170811-111407-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-111407-2.jpg,train
+20170920-101234-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-101234-1.jpg,train
+20171102-115412-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115412-2.jpg,train
+20170705-170314-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170705-170314-0.jpg,train
+20170714-122506-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-122506-3.jpg,train
+20170811-125033-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-125033-2.jpg,train
+20170811-113555-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-113555-1.jpg,train
+20170217-120307-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-120307-0.jpg,train
+20170920-172144-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-172144-1.jpg,train
+20170920-121137-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-121137-2.jpg,train
+20170718-100305-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-100305-2.jpg,train
+20161207-111654-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-111654-0.jpg,train
+20170217-114455-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-114455-0.jpg,train
+20170920-113814-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113814-3.jpg,train
+20171102-103617-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-103617-3.jpg,train
+20170127-102411-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-102411-0.jpg,train
+20171102-115036-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115036-1.jpg,train
+20170714-165953-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-165953-1.jpg,train
+20170217-151220-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-151220-0.jpg,train
+20170811-133815-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-133815-1.jpg,train
+20170217-122112-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-122112-0.jpg,train
+20170920-095743-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095743-2.jpg,train
+20170811-131529-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-131529-1.jpg,train
+20170715-114504-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-114504-1.jpg,train
+20170811-130826-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-130826-2.jpg,train
+20170210-132316-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-132316-0.jpg,train
+20170714-175912-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-175912-1.jpg,train
+20170126-100322-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-100322-0.jpg,train
+20170920-192007-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-192007-1.jpg,train
+20170610-120919-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-120919-0.jpg,train
+20171102-121435-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121435-3.jpg,train
+20170610-121827-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-121827-0.jpg,train
+20171102-121348-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121348-2.jpg,train
+20170920-183535-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-183535-1.jpg,train
+20171102-103218-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-103218-3.jpg,train
+20170920-113646-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113646-3.jpg,train
+20170610-122608-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122608-0.jpg,train
+20170610-122203-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122203-0.jpg,train
+20170714-131052-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-131052-1.jpg,train
+20170501-143847-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-143847-0.jpg,train
+20170210-132406-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-132406-0.jpg,train
+20170126-095805-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-095805-0.jpg,train
+20170920-132601-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-132601-2.jpg,train
+20170714-113205-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-113205-2.jpg,train
+20170127-101839-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101839-0.jpg,train
+20170714-130929-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-130929-1.jpg,train
+20170811-115045-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-115045-1.jpg,train
+20170207-153815-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170207-153815-0.jpg,train
+20170718-101405-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-101405-2.jpg,train
+20170127-101415-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101415-0.jpg,train
+20170217-114152-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-114152-0.jpg,train
+20170501-143151-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-143151-0.jpg,train
+20171102-102316-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-102316-1.jpg,train
+20161207-111327-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-111327-0.jpg,train
+20171102-102846-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-102846-3.jpg,train
+20170127-100741-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-100741-0.jpg,train
+20170304-124640-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-124640-0.jpg,train
+20170811-132926-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-132926-2.jpg,train
+20170920-095509-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095509-1.jpg,train
+20170718-132000-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-132000-2.jpg,train
+20170811-103902-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-103902-1.jpg,train
+20171102-122911-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122911-2.jpg,train
+20170714-142201-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142201-3.jpg,train
+20170920-190809-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-190809-1.jpg,train
+20170714-110704-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-110704-3.jpg,train
+20170714-110932-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-110932-3.jpg,train
+20170714-114854-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-114854-3.jpg,train
+20170217-103018-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-103018-0.jpg,train
+20170920-185054-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-185054-1.jpg,train
+20170811-133159-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-133159-1.jpg,train
+20170715-150318-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-150318-1.jpg,train
+20170217-110907-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-110907-0.jpg,train
+20170920-114717-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114717-3.jpg,train
+20170920-165507-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-165507-1.jpg,train
+20170920-180443-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-180443-1.jpg,train
+20170811-123613-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-123613-2.jpg,train
+20170811-130004-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-130004-1.jpg,train
+20170811-124710-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-124710-1.jpg,train
+20170920-190555-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-190555-1.jpg,train
+20170610-122438-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122438-0.jpg,train
+20170811-114044-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-114044-1.jpg,train
+20170714-133725-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-133725-1.jpg,train
+20171102-122003-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122003-2.jpg,train
+20170714-170854-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-170854-1.jpg,train
+20170811-124858-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-124858-1.jpg,train
+20170920-163450-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-163450-3.jpg,train
+20170714-120537-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120537-3.jpg,train
+20170811-130221-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-130221-1.jpg,train
+20170920-185502-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-185502-1.jpg,train
+20170920-183850-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-183850-1.jpg,train
+20170920-100505-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100505-2.jpg,train
+20170706-130402-3.jpg,1,Lantana,1,/content/deepweeds/images/20170706-130402-3.jpg,train
+20171102-120417-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120417-1.jpg,train
+20171102-114650-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-114650-1.jpg,train
+20170920-100128-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100128-3.jpg,train
+20170714-135350-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-135350-3.jpg,train
+20170920-171913-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-171913-1.jpg,train
+20170127-101244-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101244-0.jpg,train
+20170522-123520-0.jpg,1,Lantana,1,/content/deepweeds/images/20170522-123520-0.jpg,train
+20170714-110545-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-110545-3.jpg,train
+20170501-142831-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-142831-0.jpg,val
+20170920-112654-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-112654-3.jpg,val
+20170410-154812-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-154812-0.jpg,val
+20170410-154619-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-154619-0.jpg,val
+20170304-124424-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-124424-0.jpg,val
+20170610-122454-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122454-0.jpg,val
+20171102-123406-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-123406-3.jpg,val
+20170714-131037-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-131037-1.jpg,val
+20171102-121434-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121434-2.jpg,val
+20161207-144946-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-144946-0.jpg,val
+20170714-120648-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120648-3.jpg,val
+20170714-120022-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120022-3.jpg,val
+20170304-124720-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-124720-0.jpg,val
+20170501-144030-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144030-0.jpg,val
+20170217-115719-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-115719-0.jpg,val
+20170920-130439-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-130439-2.jpg,val
+20171102-103229-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-103229-1.jpg,val
+20170920-163436-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-163436-3.jpg,val
+20170217-145842-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-145842-0.jpg,val
+20170714-141314-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-141314-3.jpg,val
+20170714-115307-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115307-3.jpg,val
+20170127-101340-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101340-0.jpg,val
+20170920-111229-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-111229-2.jpg,val
+20170920-185008-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-185008-1.jpg,val
+20170704-154722-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170704-154722-0.jpg,val
+20170714-111038-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-111038-2.jpg,val
+20170610-123017-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-123017-0.jpg,val
+20170811-163650-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-163650-1.jpg,val
+20170714-142715-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142715-2.jpg,val
+20170811-115032-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-115032-2.jpg,val
+20171102-122811-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122811-1.jpg,val
+20170920-133159-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-133159-2.jpg,val
+20170811-100837-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-100837-2.jpg,val
+20171102-115722-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115722-3.jpg,val
+20170920-094254-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-094254-1.jpg,val
+20170210-150629-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-150629-0.jpg,val
+20170714-170638-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-170638-1.jpg,val
+20170130-102038-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102038-0.jpg,val
+20170715-161812-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-161812-1.jpg,val
+20170610-122710-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122710-0.jpg,val
+20170207-153840-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170207-153840-0.jpg,val
+20170711-113916-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170711-113916-0.jpg,val
+20170210-133803-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-133803-0.jpg,val
+20170920-132804-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-132804-2.jpg,val
+20171102-122743-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122743-3.jpg,val
+20170920-162141-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-162141-3.jpg,val
+20170627-103912-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170627-103912-0.jpg,val
+20170920-163942-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-163942-3.jpg,val
+20170920-113711-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113711-2.jpg,val
+20170920-115939-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115939-2.jpg,val
+20170410-124729-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-124729-0.jpg,val
+20170811-132546-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-132546-1.jpg,val
+20170920-183557-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-183557-1.jpg,val
+20170714-112114-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-112114-3.jpg,val
+20170714-115409-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115409-3.jpg,val
+20170127-100941-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-100941-0.jpg,val
+20170127-102301-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-102301-0.jpg,val
+20170714-140328-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-140328-1.jpg,val
+20170304-124907-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170304-124907-0.jpg,val
+20170811-110215-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-110215-2.jpg,val
+20170127-102850-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-102850-0.jpg,val
+20171102-122541-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122541-2.jpg,val
+20170718-132932-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-132932-2.jpg,val
+20170718-101509-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-101509-2.jpg,val
+20170920-114115-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114115-3.jpg,val
+20170920-164043-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-164043-3.jpg,val
+20170920-113748-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-113748-2.jpg,val
+20170920-172318-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-172318-1.jpg,val
+20170718-101446-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-101446-2.jpg,val
+20170714-175853-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-175853-1.jpg,val
+20170130-102331-0.jpg,1,Lantana,1,/content/deepweeds/images/20170130-102331-0.jpg,val
+20170715-134501-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-134501-1.jpg,val
+20170714-111116-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-111116-2.jpg,val
+20160928-140747-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20160928-140747-0.jpg,val
+20170811-131023-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-131023-1.jpg,val
+20171025-082330-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20171025-082330-1.jpg,val
+20170714-140012-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-140012-1.jpg,val
+20170920-183022-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-183022-1.jpg,val
+20170217-101249-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-101249-0.jpg,val
+20171102-123636-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-123636-2.jpg,val
+20170714-141657-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-141657-3.jpg,val
+20170714-122419-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-122419-3.jpg,val
+20171102-120158-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120158-2.jpg,val
+20170811-132433-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-132433-2.jpg,val
+20170811-102345-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-102345-1.jpg,val
+20170920-131001-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-131001-2.jpg,val
+20170920-102052-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-102052-2.jpg,val
+20170714-170622-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-170622-1.jpg,val
+20170501-144305-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144305-0.jpg,val
+20170811-125440-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-125440-1.jpg,val
+20171102-122202-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122202-3.jpg,val
+20170920-095313-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095313-3.jpg,val
+20170920-134736-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-134736-2.jpg,val
+20170803-131649-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170803-131649-1.jpg,val
+20170920-185845-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-185845-1.jpg,val
+20170920-133333-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-133333-2.jpg,val
+20170714-140428-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-140428-2.jpg,val
+20170811-104017-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-104017-2.jpg,val
+20170410-154446-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-154446-0.jpg,val
+20170811-134054-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-134054-2.jpg,val
+20170501-144448-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144448-0.jpg,val
+20170715-141041-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-141041-1.jpg,val
+20170714-142931-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142931-2.jpg,val
+20170920-093909-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-093909-1.jpg,val
+20170920-162519-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-162519-3.jpg,val
+20170811-162931-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-162931-1.jpg,val
+20170714-135916-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-135916-1.jpg,val
+20170811-132342-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-132342-1.jpg,val
+20170811-134348-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-134348-2.jpg,val
+20170811-124944-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-124944-1.jpg,val
+20170714-121735-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-121735-3.jpg,val
+20170718-101417-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-101417-2.jpg,val
+20170210-133043-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-133043-0.jpg,val
+20170920-095837-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095837-2.jpg,val
+20170714-135705-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-135705-3.jpg,val
+20170706-110738-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170706-110738-0.jpg,val
+20171102-121613-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121613-1.jpg,val
+20170217-151558-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-151558-0.jpg,val
+20170714-141732-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-141732-2.jpg,val
+20170501-143200-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-143200-0.jpg,val
+20170210-131711-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-131711-0.jpg,val
+20170714-143055-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-143055-2.jpg,val
+20170610-123642-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-123642-0.jpg,val
+20170501-142446-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-142446-0.jpg,val
+20170920-183005-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-183005-1.jpg,val
+20170210-132705-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-132705-0.jpg,val
+20170920-100519-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100519-2.jpg,val
+20170705-170234-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170705-170234-0.jpg,val
+20170920-120333-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-120333-2.jpg,val
+20170920-115453-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115453-3.jpg,val
+20170714-143028-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-143028-1.jpg,val
+20170920-174836-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-174836-1.jpg,val
+20170920-111647-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-111647-2.jpg,val
+20170714-112445-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-112445-2.jpg,val
+20170920-160318-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-160318-3.jpg,val
+20170127-101855-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101855-0.jpg,test
+20170811-103503-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-103503-2.jpg,test
+20170920-095834-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095834-3.jpg,test
+20170714-170504-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-170504-1.jpg,test
+20170811-104159-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-104159-2.jpg,test
+20170207-155248-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170207-155248-0.jpg,test
+20170217-111120-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-111120-0.jpg,test
+20171102-115453-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115453-2.jpg,test
+20170920-115330-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115330-2.jpg,test
+20170920-164212-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-164212-3.jpg,test
+20170920-162359-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-162359-3.jpg,test
+20170217-121630-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-121630-0.jpg,test
+20170501-144335-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144335-0.jpg,test
+20170920-192209-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-192209-1.jpg,test
+20170501-143110-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-143110-0.jpg,test
+20170920-183814-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-183814-1.jpg,test
+20170217-114335-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-114335-0.jpg,test
+20170715-155256-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-155256-1.jpg,test
+20170714-121008-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-121008-3.jpg,test
+20170718-101243-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-101243-2.jpg,test
+20170217-112348-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-112348-0.jpg,test
+20170704-154139-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170704-154139-0.jpg,test
+20170410-153511-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-153511-0.jpg,test
+20170811-132911-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-132911-1.jpg,test
+20170714-140705-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-140705-1.jpg,test
+20170627-103656-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170627-103656-0.jpg,test
+20170920-130803-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-130803-2.jpg,test
+20170714-140404-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-140404-1.jpg,test
+20170126-100427-0.jpg,1,Lantana,1,/content/deepweeds/images/20170126-100427-0.jpg,test
+20170714-140539-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-140539-2.jpg,test
+20170811-162503-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-162503-1.jpg,test
+20170811-110324-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-110324-1.jpg,test
+20170210-133449-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-133449-0.jpg,test
+20170210-133424-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-133424-0.jpg,test
+20171102-121309-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121309-3.jpg,test
+20170920-102030-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-102030-1.jpg,test
+20170610-120826-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-120826-0.jpg,test
+20170714-135413-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-135413-3.jpg,test
+20170715-135754-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-135754-1.jpg,test
+20170718-101114-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-101114-2.jpg,test
+20170920-160233-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-160233-3.jpg,test
+20170920-135932-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-135932-2.jpg,test
+20170920-191259-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-191259-1.jpg,test
+20170714-142112-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142112-2.jpg,test
+20170714-121836-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-121836-2.jpg,test
+20170217-113508-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-113508-0.jpg,test
+20170715-104201-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-104201-1.jpg,test
+20170127-101726-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101726-0.jpg,test
+20170410-123553-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-123553-0.jpg,test
+20170521-153505-0.jpg,1,Lantana,1,/content/deepweeds/images/20170521-153505-0.jpg,test
+20170217-150720-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-150720-0.jpg,test
+20170711-113229-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170711-113229-0.jpg,test
+20171102-122909-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122909-1.jpg,test
+20170920-183139-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-183139-1.jpg,test
+20170714-134219-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-134219-1.jpg,test
+20170217-115950-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-115950-0.jpg,test
+20170714-110824-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-110824-3.jpg,test
+20171102-122608-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122608-3.jpg,test
+20170715-143826-1.jpg,1,Lantana,1,/content/deepweeds/images/20170715-143826-1.jpg,test
+20160928-141355-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20160928-141355-0.jpg,test
+20170217-102457-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-102457-0.jpg,test
+20170711-120643-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170711-120643-0.jpg,test
+20170811-133458-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-133458-1.jpg,test
+20170714-115344-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115344-2.jpg,test
+20170217-103710-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-103710-0.jpg,test
+20170811-111413-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-111413-1.jpg,test
+20170714-142346-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142346-2.jpg,test
+20170210-131858-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-131858-0.jpg,test
+20170610-121741-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-121741-0.jpg,test
+20171102-121110-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121110-3.jpg,test
+20170920-160548-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-160548-3.jpg,test
+20171102-115107-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-115107-2.jpg,test
+20170610-122906-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122906-0.jpg,test
+20170920-130458-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-130458-2.jpg,test
+20170920-184837-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-184837-1.jpg,test
+20170610-123952-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-123952-0.jpg,test
+20171025-082439-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20171025-082439-1.jpg,test
+20170920-111244-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-111244-2.jpg,test
+20170217-121555-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-121555-0.jpg,test
+20170210-132249-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170210-132249-0.jpg,test
+20170920-114830-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-114830-3.jpg,test
+20170920-100021-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100021-1.jpg,test
+20171102-123036-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-123036-3.jpg,test
+20170714-115632-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-115632-2.jpg,test
+20171102-120202-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120202-3.jpg,test
+20170714-120723-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-120723-3.jpg,test
+20170920-095108-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095108-1.jpg,test
+20170127-103003-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-103003-0.jpg,test
+20170217-101133-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-101133-0.jpg,test
+20170127-101438-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-101438-0.jpg,test
+20170714-114353-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-114353-2.jpg,test
+20170714-114948-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-114948-2.jpg,test
+20171102-121033-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121033-3.jpg,test
+20170217-102010-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-102010-0.jpg,test
+20170714-111950-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-111950-2.jpg,test
+20170714-150655-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-150655-1.jpg,test
+20171102-102254-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-102254-1.jpg,test
+20170718-131839-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-131839-2.jpg,test
+20170714-111926-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-111926-2.jpg,test
+20170920-155944-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-155944-3.jpg,test
+20170501-144327-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-144327-0.jpg,test
+20170610-123756-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-123756-0.jpg,test
+20170405-160024-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170405-160024-0.jpg,test
+20170920-160348-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-160348-3.jpg,test
+20170920-120217-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-120217-2.jpg,test
+20170714-132657-1.jpg,1,Lantana,1,/content/deepweeds/images/20170714-132657-1.jpg,test
+20170501-142811-0.jpg,1,Lantana,1,/content/deepweeds/images/20170501-142811-0.jpg,test
+20170920-112414-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-112414-3.jpg,test
+20170410-124556-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170410-124556-0.jpg,test
+20170920-095635-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-095635-2.jpg,test
+20170920-171122-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-171122-3.jpg,test
+20170811-131217-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170811-131217-1.jpg,test
+20170217-112531-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-112531-0.jpg,test
+20171025-082312-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20171025-082312-1.jpg,test
+20170217-112903-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170217-112903-0.jpg,test
+20170714-112930-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-112930-2.jpg,test
+20171102-121948-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-121948-1.jpg,test
+20170920-163318-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-163318-3.jpg,test
+20170714-112620-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-112620-2.jpg,test
+20171102-120742-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120742-3.jpg,test
+20170610-122744-0.jpg,1,Lantana,1,/content/deepweeds/images/20170610-122744-0.jpg,test
+20171102-104920-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-104920-1.jpg,test
+20170920-115656-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-115656-2.jpg,test
+20170127-103337-0.jpg,1,Lantana,1,/content/deepweeds/images/20170127-103337-0.jpg,test
+20170920-100851-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-100851-2.jpg,test
+20170803-131611-1.jpg,0,Chinee apple,0,/content/deepweeds/images/20170803-131611-1.jpg,test
+20170718-101215-2.jpg,0,Chinee apple,0,/content/deepweeds/images/20170718-101215-2.jpg,test
+20161207-111143-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20161207-111143-0.jpg,test
+20170920-181420-1.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-181420-1.jpg,test
+20171102-120108-2.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-120108-2.jpg,test
+20170920-110518-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20170920-110518-3.jpg,test
+20170207-153930-0.jpg,0,Chinee apple,0,/content/deepweeds/images/20170207-153930-0.jpg,test
+20170714-142424-3.jpg,1,Lantana,1,/content/deepweeds/images/20170714-142424-3.jpg,test
+20170714-135852-2.jpg,1,Lantana,1,/content/deepweeds/images/20170714-135852-2.jpg,test
+20171102-122956-3.jpg,2,Parkinsonia,2,/content/deepweeds/images/20171102-122956-3.jpg,test

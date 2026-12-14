@@ -1,0 +1,4 @@
+skenario,accuracy,macro_F1,epoch_berjalan,waktu_latih_s,waktu_inferensi_s,waktu_preprocessing_s
+E1_asli,0.6593,0.6438,17,535.4428,2.0356,0.0908
+E2_HE,0.6963,0.6935,30,1028.1844,1.5082,0.3205
+E3_CLAHE,0.6963,0.6861,13,434.6198,1.5882,0.671
